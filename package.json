@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "predeploy": "npm run build",
+    "predeploy": "pnpm build",
     "deploy": "npx gh-pages -d out -t true"
   },
   "homepage": "https://hunterho07.github.io/d17-i3-BestzDeal",
@@ -32,5 +32,6 @@
     "gh-pages": "^6.3.0",
     "tailwindcss": "^4",
     "typescript": "^5"
-  }
+  },
+  "packageManager": "pnpm@11.4.0"
 }
